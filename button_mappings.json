@@ -1,0 +1,22 @@
+﻿{
+    "google": "0x21",
+    "mic": "0x73",
+    "home": "0x23",
+    "back": "0x24",
+    "netflix": "0x6C",
+    "youtube": "0x6D",
+    "prime": "0x72",
+    "live": "0x89",
+    "guide": "0x8D",
+    "power": "0x30",
+    "ok": "0x41",
+    "up": "0x42",
+    "down": "0x43",
+    "left": "0x44",
+    "right": "0x45",
+    "vol_up": "0xE9",
+    "vol_down": "0xEA",
+    "mute": "0xE2",
+    "channel_up": "0x9C",
+    "channel_down": "0x9D"
+}

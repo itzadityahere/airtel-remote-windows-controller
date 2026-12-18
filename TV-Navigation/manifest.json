@@ -1,0 +1,18 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Airtel TV Navigation",
+  "version": "1.0",
+  "description": "TV-style remote navigation for streaming websites.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://www.crunchyroll.com/*",
+        "https://www.primevideo.com/*",
+        "https://www.amazon.com/gp/video/*"
+      ],
+      "js": ["navigation.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
